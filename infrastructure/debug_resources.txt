@@ -1,0 +1,13 @@
+# This file documents the correct Terraform attribute names for Azure resources:
+# 
+# azurerm_search_service outputs:
+#   - primary_search_key (string)
+#   - query_keys (list)
+#   
+# azurerm_cosmosdb_account outputs:
+#   - endpoint (string)
+#   - primary_master_key (string)
+#
+# azurerm_linux_web_app outputs:
+#   - default_hostname (string)
+#   - outbound_ip_addresses (string)
