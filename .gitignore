@@ -1,10 +1,81 @@
-.venv
-.env
+# Python
 __pycache__/
-*.pyc
-*.db
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+backend/.venv/
+*.egg-info/
+.pytest_cache/
+*.sqlite3
+db.sqlite3
+
+# Django
+*.log
+local_settings.py
+settings.py.broken
+media/
+staticfiles/
+
+# Secrets & Environment
+.env
+.env.local
+.env.production
+*.env
+test_secrets.py
+local.settings.json
+host.json
+func.json
+
+# Azure & Terraform
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform/
+terraform.tfstate.backup
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraform.lock.hcl
+terraform.tfstate.backup
+
+# Node & React
 node_modules/
+frontend/node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp/
+.pnp.js
 dist/
 build/
-*.log
+.cache/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
 .DS_Store
+
+# Logs
+*.log
+*.log.*
+server.log
+frontend.log
+deployment.log
+
+# Misc
+.azure/
+.azureconfig
+*.bak
+*.backup
+.coverage
+htmlcov/

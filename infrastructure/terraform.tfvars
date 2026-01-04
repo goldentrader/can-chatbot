@@ -1,3 +1,3 @@
 resource_group_name = "can-chatbot-rg"
-location             = "West Europe"
-prefix               = "can2025"
+location            = "switzerlandnorth"
+prefix              = "can2026"
