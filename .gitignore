@@ -88,3 +88,5 @@ terraform-provider-*
 *.terraform-provider-*
 providers/
 .terraformrc
+*.tfvars
+terraform.tfvars
