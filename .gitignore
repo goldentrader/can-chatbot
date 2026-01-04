@@ -79,3 +79,12 @@ deployment.log
 *.backup
 .coverage
 htmlcov/
+
+# Terraform Providers & Cache (CRITICAL - 200MB+ files)
+.terraform/
+.terraform.lock.hcl
+.terraform/providers/
+terraform-provider-*
+*.terraform-provider-*
+providers/
+.terraformrc
